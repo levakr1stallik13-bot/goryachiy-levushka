@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Горячий Лёвушка — неоновая кофейня</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 3h3l3 12h10l3-9H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></symbol>
+    <symbol id="i-cup"viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 11h1.5a2.5 2.5 0 0 1 0 5H16.5M8 6c-1-1 1-2 0-3M12 6c-1-1 1-2 0-3"/></symbol>
+    <symbol id="i-bean" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="7" ry="10" transform="rotate(35 12 12)"/><path d="M17 5c-6 3-3 9-10 14"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 20h16v-7H4zM4 16c2 2 3-2 5 0s3-2 5 0 3-2 6 0M12 13V9M12 6a1.5 1.5 0 0 0 0-3 1.5 1.5 0 0 0 0 3z"/></symbol>
+    <symbol id="i-ice" viewBox="0 0 24 24"><path d="M6 8h12l-1.5 13h-9zM5 8h14M13 8l3-6h3M9 12h3v3H9z"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.500 16.500a5 5 0 0 1 7 0M12 20h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7 7-13a7 7 0 0 0-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a13 13 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  </svg>
+
+  <header class="top">
+    <div class="logo">
+      <button type="button" class="neon-trigger logo-cup" aria-label="Неоновая чашка"><svg class="icon"><use href="#i-cup"/></svg></button>
+      <a href="#home">Горячий Лёвушка</a>
+    </div>
+    <nav>
+      <a href="#menu">Меню</a>
+      <a href="#why">О нас</a>
+      <a href="#contacts">Контакты</a>
+      <button type="button" id="cart-button" aria-label="Открыть корзину">
+        <svg class="icon"><use href="#i-cart"/></svg>
+        <span id="cart-count">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="open-sign">мы открыты</p>
+        <h1>Горячий <span>Лёвушка</span></h1>
+        <p class="lead">Кофе, который светит ярче вывески. Заходите погреться, поболтать и зарядиться.</p>
+        <a class="btn" href="#menu">Смотреть меню</a>
+      </div>
+      <button type="button" class="neon-cup neon-trigger" aria-label="Неоновая чашка">
+        <svg viewBox="0 0 240 240" aria-hidden="true">
+          <g class="steam">
+            <path d="M85 85c-18-20 18-30 0-55"/>
+            <path d="M120 85c-18-20 18-30 0-55"/>
+            <path d="M155 85c-18-20 18-30 0-55"/>
+          </g>
+          <path class="cup" d="M50 105h140v45c0 33-27 55-60 55h-20c-33 0-60-22-60-55z"/>
+          <path class="cup" d="M190 120h8c34 0 30 50-12 50"/>
+          <path class="saucer" d="M35 222h170"/>
+          <path class="heart" d="M120 175c-40-24-22-55 0-33 22-22 40 9 0 33z"/>
+        </svg>
+      </button>
+    </section>
+
+    <section id="menu">
+      <h2>Меню</h2>
+      <div class="grid">
+        <article class="card pink" data-sizes="cup">
+          <div class="bubble"><svg class="icon"><use href="#i-cup"/></svg></div>
+          <h3>Капучино «Лёвушка»</h3>
+          <p>Нежная пенка и корица.</p>
+          <b>220 ₽</b>
+          <button type="button" class="btn add">В корзину</button>
+        </article>
+        <article class="card blue" data-sizes="shot">
+          <div class="bubble"><svg class="icon"><use href="#i-bean"/></svg></div>
+          <h3>Эспрессо «Рык»</h3>
+          <p>Крепкий и бодрящий.</p>
+          <b>150 ₽</b>
+          <button type="button" class="btn add">В корзину</button>
+        </article>
+        <article class="card violet" data-sizes="cup">
+          <div class="bubble"><svg class="icon"><use href="#i-ice"/></svg></div>
+          <h3>Неоновый айс-латте</h3>
+          <p>Холодный и освежающий.</p>
+          <b>260 ₽</b>
+          <button type="button" class="btn add">В корзину</button>
+        </article>
+        <article class="card orange">
+          <div class="bubble"><svg class="icon"><use href="#i-cake"/></svg></div>
+          <h3>Чизкейк дня</h3>
+          <p>Спросите у бариста, какой сегодня.</p>
+          <b>290 ₽</b>
+          <button type="button" class="btn add">В корзину</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2>Почему к нам</h2>
+      <div class="perks">
+        <div class="perk blue"><div class="bubble"><svg class="icon"><use href="#i-bean"/></svg></div><span>Свежая обжарка</span></div>
+        <div class="perk pink"><div class="bubble"><svg class="icon"><use href="#i-cake"/></svg></div><span>Домашние десерты</span></div>
+        <div class="perk violet"><div class="bubble"><svg class="icon"><use href="#i-wifi"/></svg></div><span>Быстрый Wi-Fi</span></div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <div class="perks">
+        <div class="perk orange"><div class="bubble"><svg class="icon"><use href="#i-pin"/></svg></div><span>ул. Примерная, 1</span></div>
+        <div class="perk blue"><div class="bubble"><svg class="icon"><use href="#i-clock"/></svg></div><span>Каждый день 8:00–22:00</span></div>
+        <div class="perk pink"><div class="bubble"><svg class="icon"><use href="#i-phone"/></svg></div><span>+7 (000) 000-00-00</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© Горячий Лёвушка</footer>
+
+  <dialog id="cart-dialog" aria-label="Ваш заказ">
+    <button type="button" class="close" aria-label="Закрыть">×</button>
+    <div id="cart-view">
+      <h2>Ваш заказ</h2>
+      <p id="cart-empty">Корзина пока пустая.</p>
+      <div id="cart-items"></div>
+      <form id="order-form">
+        <div class="line">
+          <input id="promo-input" placeholder="Промокод" aria-label="Промокод" autocomplete="off">
+          <button type="button" id="promo-apply">Применить</button>
+        </div>
+        <p id="promo-note" aria-live="polite"></p>
+        <input id="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+        <p class="total">Итого: <b id="cart-total">0 ₽</b></p>
+        <button type="submit" class="btn">Оформить заказ</button>
+      </form>
+    </div>
+    <div id="success" hidden>
+      <svg class="check" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path d="M28 52l15 15 30-32"/></svg>
+      <p id="success-text"></p>
+    </div>
+  </dialog>
+
+  <dialog id="promo-dialog" aria-label="Подарок">
+    <button type="button" class="close" aria-label="Закрыть">×</button>
+    <h2>Подарок!</h2>
+    <p>Бесплатный эспрессо по промокоду:</p>
+    <p id="promo-code"></p>
+    <button type="button" class="btn" id="promo-use">Применить в корзине</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
